@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "images",
+			"path": "../../../app/client/images"
+		},
+		{
+			"name": "MyApp",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
